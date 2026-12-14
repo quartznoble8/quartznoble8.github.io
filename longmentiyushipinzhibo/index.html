@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙门体育视频直播在线观看_龙门体育赛事高清直播_龙门体育视频在线看</title>
+<meta name="description" content="龙门体育视频直播在线观看平台，提供足球、篮球、网球等热门赛事高清直播，覆盖龙门本地体育活动与全民健身赛事，支持多端在线观看与实时比分。">
+<meta name="keywords" content="龙门体育视频直播在线观看,龙门体育赛事高清直播,龙门体育视频在线看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f8c;
+  --brand-deep:#0a3d5c;
+  --brand-light:#e4f1f9;
+  --accent:#e8871e;
+  --accent-soft:#fdf1e2;
+  --ink:#16303d;
+  --ink-soft:#4d6674;
+  --line:#d6e4ec;
+  --bg:#f6fafc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,95,140,.10);
+  --shadow-lg:0 14px 40px rgba(15,95,140,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h1{font-size:clamp(1.55rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,252,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);white-space:nowrap;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 60%,var(--accent) 100%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;
+}
+.logo span small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.5px;}
+.nav{display:flex;gap:.2rem;align-items:center;}
+.nav a{padding:.5em .85em;border-radius:9px;font-size:.92rem;color:var(--ink-soft);font-weight:600;}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--ink);
+  width:44px;height:44px;border-radius:10px;font-size:1.25rem;cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;cursor:pointer;
+  border:none;border-radius:10px;padding:.62em 1.15em;font-size:.9rem;font-weight:700;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(15,95,140,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;box-shadow:var(--shadow-lg);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover,.btn-accent:focus-visible{background:#c96f10;color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 12% -10%,rgba(232,135,30,.20),transparent 62%),
+    linear-gradient(160deg,var(--brand-deep) 0%,var(--brand) 55%,#1480b4 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;max-width:560px;max-height:560px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5em;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.32em .95em;
+  font-size:.8rem;font-weight:600;letter-spacing:.5px;margin-bottom:1rem;
+}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#63f0a6;box-shadow:0 0 0 0 rgba(99,240,166,.8);animation:pulse 1.8s infinite;}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(99,240,166,0);}100%{box-shadow:0 0 0 0 rgba(99,240,166,0);}}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffc57a;}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.96rem,1.6vw,1.08rem);max-width:44ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.3rem;}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:#ffd79a;}
+.hero-stats div span{font-size:.8rem;color:rgba(255,255,255,.78);}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:18px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-size:.82rem;color:rgba(255,255,255,.85);}
+.tag-live{background:#e8471e;color:#fff;border-radius:6px;padding:.15em .55em;font-size:.72rem;font-weight:700;}
+
+/* ===== Section shell ===== */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.sec-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+.sec-kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Filter / Search ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.45em 1.05em;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(15,95,140,.22);}
+.search-box{position:relative;flex:1 1 260px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.68em 1em .68em 2.5em;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:var(--white);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent;}
+.search-box::before{content:"⌕";position:absolute;left:.85em;top:50%;transform:translateY(-52%);color:var(--ink-soft);font-size:1.15rem;}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+.no-result.show{display:block;}
+
+/* ===== Cards ===== */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);grid-template-columns:repeat(auto-fit,minmax(268px,1fr));}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b8d5e5;}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.045);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,61,92,.92);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22em .65em;border-radius:6px;letter-spacing:.5px;
+}
+.card-badge.live{background:#e8471e;}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4em;font-size:1.05rem;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin-bottom:1em;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.75rem;}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:8px;cursor:pointer;
+  padding:.3em .6em;font-size:.8rem;color:var(--ink-soft);font-family:inherit;display:inline-flex;align-items:center;gap:.3em;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#ffe9ee;border-color:#f395a7;color:#c92a4e;}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#b5670c;}
+
+/* ===== Two-column content ===== */
+.split{display:grid;grid-template-columns:1.4fr .9fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:start;}
+.prose p{color:var(--ink-soft);}
+.prose h3{color:var(--brand-deep);margin-top:1.5em;}
+.prose h3:first-child{margin-top:0;}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;}
+.feature-list li{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:.85rem 1rem;font-size:.92rem;color:var(--ink-soft);
+}
+.feature-list li strong{color:var(--brand-deep);display:block;margin-bottom:.15em;}
+.side-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow);}
+.side-card + .side-card{margin-top:1.2rem;}
+.side-card h3{color:var(--brand-deep);font-size:1.05rem;margin-bottom:.8em;}
+.schedule{list-style:none;padding:0;margin:0;}
+.schedule li{display:flex;gap:.8rem;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.88rem;color:var(--ink-soft);}
+.schedule li:last-child{border-bottom:none;}
+.schedule time{color:var(--accent);font-weight:800;flex:none;width:4.2em;}
+.schedule b{display:block;color:var(--ink);font-weight:700;}
+
+/* ===== Numbers band ===== */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#1878ab);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.4rem;box-shadow:var(--shadow-lg);
+}
+.band div{text-align:center;}
+.band strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#ffce8f;}
+.band span{font-size:.86rem;color:rgba(255,255,255,.82);}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:860px;margin:0 auto;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--brand-deep);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .2s;flex:none;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;}
+
+/* ===== Comments ===== */
+.comments{max-width:860px;margin:0 auto;}
+.comment{touch-action:manipulation;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.8rem;}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none;}
+.comment-head b{font-size:.9rem;color:var(--ink);}
+.comment-head time{font-size:.76rem;color:var(--ink-soft);margin-left:auto;}
+.comment p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.comment-more{display:none;}
+.comment.open .comment-more{display:block;}
+
+/* ===== Footer ===== */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.8);padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9em;letter-spacing:1px;}
+.site-footer a{color:rgba(255,255,255,.78);display:block;padding:.18em 0;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffce8f;}
+.footer-about p{color:rgba(255,255,255,.68);margin-top:.8em;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:rgba(255,255,255,.55);font-size:.8rem;}
+
+/* ===== Toast & back-to-top ===== */
+#toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,58,.55);display:none;place-items:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:16px;padding:1.6rem;max-width:440px;width:100%;box-shadow:var(--shadow-lg);
+}
+.modal h3{color:var(--brand-deep);}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal .btn{margin-top:.6rem;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--white);border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.25rem;
+    box-shadow:var(--shadow-lg);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.75em .9em;}
+  .nav-toggle{display:block;}
+  .header-actions .btn-primary{display:none;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  .band{border-radius:14px;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="龙门体育视频直播在线观看首页">
+      <span class="logo-mark">龙门</span>
+      <span>龙门体育<small>SPORTS LIVE</small></span>
+    </a>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#live" class="active">直播大厅</a>
+      <a href="#schedule">赛事预告</a>
+      <a href="#guide">观看指南</a>
+      <a href="#story">龙门故事</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-primary" id="openModalBtn" type="button">立即观看</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot-live"></span>正在直播 · 龙门体育赛事频道</span>
+        <h1 id="heroTitle">龙门体育视频直播在线观看，随时进入赛场第一现场</h1>
+        <p>龙门体育视频直播在线观看平台聚合足球、篮球、网球、羽毛球等热门项目，覆盖龙门本地全民健身联赛与城市邀请赛。无需下载客户端，打开网页即可进入高清直播间，实时比分与文字解说同步更新。</p>
+        <div class="hero-cta">
+          <button class="btn btn-accent" type="button" data-scroll="#live">进入直播大厅</button>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><span>每日直播场次</span></div>
+          <div><strong>6</strong><span>覆盖运动项目</span></div>
+          <div><strong>1080P</strong><span>高清画质标准</span></div>
+          <div><strong>7×24</strong><span>在线客服响应</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="龙门体育视频直播在线观看平台正在直播的田径赛场画面" width="900" height="563" loading="eager">
+        <div class="meta">
+          <span>龙门城市邀请赛 · 男子足球</span>
+          <span class="tag-live">LIVE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Live Hall</span>
+        <h2 id="liveTitle">直播大厅：龙门体育视频直播在线观看热门场次</h2>
+        <p>按项目筛选或搜索赛事名称，快速找到你想看的龙门体育视频直播在线观看入口。所有直播间支持画质切换、弹幕互动与赛程回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按项目筛选直播">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="足球">足球</button>
+          <button class="chip" type="button" data-filter="篮球">篮球</button>
+          <button class="chip" type="button" data-filter="网球">网球</button>
+          <button class="chip" type="button" data-filter="羽毛球">羽毛球</button>
+          <button class="chip" type="button" data-filter="综合">综合</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索赛事、队伍或直播间" aria-label="搜索龙门体育直播赛事">
+        </div>
+      </div>
+
+      <div class="grid" id="liveGrid">
+        <article class="card" data-cat="足球" data-keywords="龙门城市邀请赛 男子足球 决赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="龙门城市邀请赛男子足球决赛直播画面，绿茵球场全景" width="800" height="450" loading="lazy">
+            <span class="card-badge live">正在直播</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门城市邀请赛 · 男子足球决赛</h3>
+            <p>东岸联队对阵西岭竞技，两支队伍在半决赛中均以两球优势取胜，中场控制力是本次龙门体育视频直播在线观看的看点核心。</p>
+            <div class="card-meta">
+              <span>今晚 19:30 · 龙门体育中心</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>326</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球" data-keywords="龙门篮球联赛 半决赛 篮板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="龙门篮球联赛半决赛直播画面，球员突破上篮瞬间" width="800" height="450" loading="lazy">
+            <span class="card-badge live">正在直播</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门篮球联赛 · 半决赛第二回合</h3>
+            <p>北港飞鹰与城南劲旅的三分火力对决，场均得分都超过 85 分。直播间同步提供篮板与助攻数据面板。</p>
+            <div class="card-meta">
+              <span>今日 20:00 · 龙门体育馆</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>218</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="网球" data-keywords="龙门网球公开赛 单打 硬地">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=800&q=70" alt="龙门网球公开赛单打比赛直播，球员正手击球特写" width="800" height="450" loading="lazy">
+            <span class="card-badge">预告</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门网球公开赛 · 单打八强战</h3>
+            <p>硬地赛场的底线对拉将成为主调。八强中有三位本地球员晋级，龙门体育视频直播在线观看将全程跟进每盘比数。</p>
+            <div class="card-meta">
+              <span>12月5日 15:00 · 滨江网球公园</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>142</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="羽毛球" data-keywords="龙门羽毛球团体赛 混双 小组赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1613918431703-aa50889e3be9?auto=format&fit=crop&w=800&q=70" alt="龙门羽毛球团体赛混双小组赛直播，双打配合画面" width="800" height="450" loading="lazy">
+            <span class="card-badge">回看</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门羽毛球团体赛 · 混双小组赛</h3>
+            <p>六支队伍两两交手，赛制为三局两胜。回看版本保留完整的慢镜头与多角度重放，适合反复研究战术细节。</p>
+            <div class="card-meta">
+              <span>12月4日 10:00 · 龙门全民健身馆</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>97</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综合" data-keywords="龙门全民健身运动会 田径 趣味赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="龙门全民健身运动会直播，跑者在跑道上冲线" width="800" height="450" loading="lazy">
+            <span class="card-badge">预告</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门全民健身运动会 · 开幕式</h3>
+            <p>包含田径、趣味接力与亲子项目共十四个小项。开幕式之后直接接入主场直播，龙门体育视频直播在线观看不中断。</p>
+            <div class="card-meta">
+              <span>12月6日 09:00 · 龙门体育公园</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>184</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球" data-keywords="龙门青年足球联赛 U19 小组赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=800&q=70" alt="龙门青年足球联赛U19小组赛直播，年轻球员拼抢画面" width="800" height="450" loading="lazy">
+            <span class="card-badge">回看</span>
+          </div>
+          <div class="card-body">
+            <h3>龙门青年足球联赛 U19 · 小组赛</h3>
+            <p>青训体系的成果展示，三支梯队队伍同场竞技。龙门体育视频直播在线观看为青训赛事保留完整技术统计。</p>
+            <div class="card-meta">
+              <span>12月3日 14:00 · 东湖足球场</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="为这场直播点赞">♥ <b>73</b></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这场直播">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的直播场次，试试其他项目或更换关键词。</div>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt-bg" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Schedule</span>
+        <h2 id="scheduleTitle">赛事预告与观赛日历</h2>
+        <p>提前规划你的龙门体育视频直播在线观看时间。以下为三日内的重点场次，开赛前半小时直播间自动开放。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>今日重点：足球决赛与篮球半决赛背靠背</h3>
+          <p>今晚两场焦点赛事间隔四十分钟，足球决赛结束后直播间会立刻切换到篮球半决赛的信号源，观众无需重新进入页面。龙门体育视频直播在线观看的导播团队会在间隙播放赛前热身与阵型解析，帮助观众快速进入状态。</p>
+          <h3>明日看点：网球八强硬地对决</h3>
+          <p>滨江网球公园的三号球场已完成地面维护，球速预计比上一轮更快。单打八强战采用三盘两胜制，若出现长盘决胜，直播间将延长推流时间，确保龙门体育视频直播在线观看的完整呈现。</p>
+          <h3>后天安排：全民健身运动会开幕</h3>
+          <p>开幕式包含方阵入场、火炬传递与全民健身展演三个环节，随后直接进入田径项目。综合频道会同时开通两个机位，观众可以在主画面与跑道特写之间自由切换。</p>
+          <ul class="feature-list">
+            <li><strong>提醒服务</strong>点击收藏按钮即可在开赛前收到站内提示，收藏状态保存在本地浏览器。</li>
+            <li><strong>多端同步</strong>手机、平板与电脑共用同一账号，观看进度与收藏列表保持一致。</li>
+            <li><strong>画质自适应</strong>网络波动时自动降档，恢复后回到 1080P，不影响龙门体育视频在线看的连贯体验。</li>
+          </ul>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>近三日赛程</h3>
+            <ul class="schedule">
+              <li><time>12/3</time><span><b>19:30 足球决赛</b>龙门城市邀请赛 · 东岸联队 vs 西岭竞技</span></li>
+              <li><time>12/3</time><span><b>20:00 篮球半决赛</b>北港飞鹰 vs 城南劲旅</span></li>
+              <li><time>12/4</time><span><b>10:00 羽毛球混双</b>团体赛小组第二轮</span></li>
+              <li><time>12/5</time><span><b>15:00 网球八强</b>龙门网球公开赛单打</span></li>
+              <li><time>12/6</time><span><b>09:00 运动会开幕</b>全民健身运动会 · 田径首日</span></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>观赛小贴士</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0;">建议使用 5GHz Wi-Fi 或有线网络观看高清信号；移动端可开启横屏全屏模式，获得更完整的赛场视野。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Guide</span>
+        <h2 id="guideTitle">龙门体育视频直播在线观看操作指南</h2>
+        <p>从进入直播间到互动评论，四步完成。平台针对移动端做了优先适配，弱网环境下也能稳定播放。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="观众使用手机观看龙门体育视频直播在线观看的操作示意" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第一步：选择赛事</h3>
+            <p>在直播大厅按项目筛选，或使用搜索框输入队伍名称。卡片上会标注直播状态与开赛时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="龙门体育视频直播在线观看画质设置与播放界面" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第二步：进入直播间</h3>
+            <p>点击卡片即可进入播放页，默认自动播放。右上角可切换 720P 与 1080P，也可手动开启弹幕。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="龙门体育赛事直播中的实时比分与数据面板" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第三步：查看实时数据</h3>
+            <p>播放器下方提供实时比分、控球率与关键事件时间轴，篮球场次还会显示犯规与暂停次数。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="球迷在龙门体育视频直播在线观看平台参与评论区互动" width="800" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第四步：参与互动</h3>
+            <p>为支持的队伍点赞、收藏心仪场次，或在评论区留下赛后点评。所有互动状态即时可见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Data</span>
+        <h2 id="dataTitle">平台运行数据一览</h2>
+        <p>数据的意义在于让龙门体育视频直播在线观看的体验可被衡量，也让每一场本地赛事被更多人看见。</p>
+      </div>
+      <div class="band">
+        <div><strong>28 场</strong><span>日均直播场次</span></div>
+        <div><strong>12.6 万</strong><span>注册观赛用户</span></div>
+        <div><strong>96.4%</strong><span>直播流畅率</span></div>
+        <div><strong>340+</strong><span>累计合作赛事</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Story</span>
+        <h2 id="storyTitle">龙门故事：从社区球场到城市直播间</h2>
+        <p>龙门体育视频直播在线观看并不只是一个播放窗口，它记录着本地体育生态的成长轨迹。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一支社区球队的十年</h3>
+          <p>东岸联队最早由八名工厂职工组成，训练场地是社区边上的一块水泥地。十年之后，他们站在龙门城市邀请赛的决赛场上，而这场比赛正通过龙门体育视频直播在线观看的信号传到城市的每个角落。球队教练在赛前采访中提到，最明显的变化不是成绩，而是每周固定来看球的观众变多了。</p>
+          <h3>青训营与校园联赛的衔接</h3>
+          <p>龙门青年足球联赛 U19 是本地青训体系的重要一环。梯队球员在这里完成从校园赛事到城市联赛的过渡，直播镜头也为年轻球员留下了可回看的技术档案。教练组会剪辑龙门体育赛事高清直播的片段，用于赛后复盘与个人技术纠正。</p>
+          <h3>全民健身的城市节奏</h3>
+          <p>全民健身运动会把田径、趣味接力与亲子项目放在同一个赛场，参赛者年龄跨度超过五十岁。龙门体育视频直播在线观看为这类赛事保留完整的开幕式与颁奖环节，因为它们同样是城市体育记忆的一部分。平台还与本地运动场馆合作，在直播间挂载场馆预约入口，让观赛之后想上场的人有地方可去。</p>
+          <h3>技术团队在幕后</h3>
+          <p>为了保证画面稳定，技术团队在主要场馆部署了多机位采集与本地转码节点，赛事信号会在本地完成一次编码再上行，降低延迟。遇到雨雪天气，户外场次会启用防雨罩与备用电源。观众在龙门体育视频在线看时看到的每一次平稳切换，背后都是这些细致的准备工作。</p>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>本地赛事关键词</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);">龙门城市邀请赛 · 龙门篮球联赛 · 龙门网球公开赛 · 龙门羽毛球团体赛 · 龙门全民健身运动会 · 龙门青年足球联赛</p>
+          </div>
+          <div class="side-card">
+            <h3>场馆分布</h3>
+            <ul class="schedule">
+              <li><time>城东</time><span><b>龙门体育中心</b>主体育场，可容纳 1.2 万人</span></li>
+              <li><time>城北</time><span><b>龙门体育馆</b>室内篮球与羽毛球场地</span></li>
+              <li><time>滨江</time><span><b>滨江网球公园</b>六片硬地球场</span></li>
+              <li><time>城西</time><span><b>东湖足球场</b>青训与社区联赛主场</span></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">龙门体育视频直播在线观看常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看龙门体育视频直播需要付费吗？</button>
+          <div class="faq-a"><p>大部分城市联赛与全民健身赛事免费开放观看，部分邀请赛的高清多机位信号需要登录后解锁。免费场次同样提供实时比分与文字解说，不影响基本观赛体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端观看画面卡顿怎么办？</button>
+          <div class="faq-a"><p>可先尝试把画质从 1080P 切换到 720P，或在设置中关闭弹幕。若仍卡顿，建议切换到 5GHz Wi-Fi，并关闭后台占用带宽的应用。直播间会在网络恢复后自动回到更高画质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过的直播可以回看吗？</button>
+          <div class="faq-a"><p>标注“回看”的场次在直播结束后两小时内上线完整录像，保留多角度与慢镜头。未标注回看的场次通常只保留精彩集锦，具体以赛事卡片上的状态标签为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞需要注册账号吗？</button>
+          <div class="faq-a"><p>不需要注册即可点赞与收藏，状态保存在本地浏览器中。登录账号后，收藏列表可在手机与电脑之间同步，开赛提醒也会更准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈直播画面问题？</button>
+          <div class="faq-a"><p>在播放页右下角找到反馈入口，选择“画面”“声音”或“延迟”类别并描述情况即可。技术团队会在工作时间内响应，节假日期间响应时间可能稍有延长。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="sec-kicker">Comments</span>
+        <h2 id="commentTitle">观众点评</h2>
+        <p>来自龙门体育视频直播在线观看观众的真实观赛反馈。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar">林</span>
+            <b>林舟</b>
+            <time>12月3日 20:14</time>
+          </div>
+          <p>足球决赛的下半场节奏很快，直播间切到战术俯视角的时候特别清楚，边路传中那一下看得明明白白。</p>
+          <div class="comment-more"><p>补一句：赛后技术统计页面如果能加上跑动距离就更完整了。</p></div>
+          <button class="icon-btn comment-toggle" type="button" data-more="展开全文" data-less="收起" style="margin-top:.6rem;">展开全文</button>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar">周</span>
+            <b>周小满</b>
+            <time>12月3日 18:42</time>
+          </div>
+          <p>在羽毛球馆现场看完再回家补的直播回看，慢镜头重放比现场大屏还细致，混双的落点判断终于看懂了。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar">陈</span>
+            <b>陈默</b>
+            <time>12月2日 21:05</time>
+          </div>
+          <p>网球八强赛的预告时间写得很清楚，收藏之后开赛前果然收到了提示，这个功能对上班族很友好。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar">吴</span>
+            <b>吴一川</b>
+            <time>12月2日 15:30</time>
+          </div>
+          <p>青训联赛能全程直播挺难得的，孩子在梯队踢球，家里老人也能在手机上看，画质够清楚。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>龙门体育视频直播在线观看</h3>
+        <p>专注本地体育赛事直播与赛事服务，覆盖足球、篮球、网球、羽毛球及全民健身综合赛事，为观众提供高清、稳定、可回看的在线观赛体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#live">直播大厅</a>
+        <a href="#schedule">赛事预告</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>热门赛事</h3>
+        <a href="#live">龙门城市邀请赛</a>
+        <a href="#live">龙门篮球联赛</a>
+        <a href="#live">龙门网球公开赛</a>
+        <a href="#story">龙门全民健身运动会</a>
+      </div>
+      <div>
+        <h3>服务与支持</h3>
+        <a href="#guide">观看帮助</a>
+        <a href="#faq">播放问题反馈</a>
+        <button class="icon-btn" id="copyLink" type="button" style="margin-top:.6rem;">复制本站链接</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 龙门体育视频直播在线观看 · 保留所有权利</span>
+      <span>内容为本地体育赛事信息整合，赛事安排以实际公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">进入龙门体育直播间</h3>
+    <p>当前共有 3 场直播正在进行。请选择你想观看的项目，我们会为你定位到对应场次。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;">
+      <button class="btn btn-primary" type="button" data-close data-jump="足球">足球决赛</button>
+      <button class="btn btn-primary" type="button" data-close data-jump="篮球">篮球半决赛</button>
+      <button class="btn btn-primary" type="button" data-close data-jump="综合">全民健身</button>
+    </div>
+    <button class="btn btn-ghost" type="button" data-close style="margin-top:1rem;">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "龙门体育视频直播在线观看",
+  "alternateName": "龙门体育直播",
+  "url": "https://www.example.com/longmen-sports-live",
+  "description": "龙门体育视频直播在线观看平台，提供足球、篮球、网球、羽毛球等热门赛事高清直播与回看服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "龙门体育",
+    "areaServed": "龙门",
+    "description": "本地体育赛事直播与赛事服务平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 平滑滚动按钮 */
+  document.querySelectorAll('[data-scroll]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.querySelector(btn.getAttribute('data-scroll'));
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  /* 窗口弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModalBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask || e.target.hasAttribute('data-close')){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+    var jump = e.target.getAttribute && e.target.getAttribute('data-jump');
+    if(jump){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      var chip = document.querySelector('.chip[data-filter="'+jump+'"]');
+      if(chip) chip.classList.add('active');
+      filterCards();
+      document.getElementById('live').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#liveGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function filterCards(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var keyOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢支持这场直播');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏，开赛前将为你提示');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var comment = btn.closest('.comment');
+      var open = comment.classList.toggle('open');
+      btn.textContent = open ? (btn.getAttribute('data-less') || '收起') : (btn.getAttribute('data-more') || '展开全文');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，欢迎分享');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); toast('链接已复制，欢迎分享'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
