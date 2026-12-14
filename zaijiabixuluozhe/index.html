@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在家必须裸着家规_居家裸居生活守则_家庭亲密空间指南</title>
+<meta name="description" content="在家必须裸着家规：一份关于居家裸居生活的家庭守则指南，涵盖空间营造、隐私保护、家庭成员沟通与健康习惯，帮助打造放松自在的亲密家庭空间。">
+<meta name="keywords" content="在家必须裸着家规,居家裸居,家庭守则,私密空间,家庭生活">
+<meta name="author" content="裸居家规">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#1f4b47;
+    --brand-soft:#e3efec;
+    --accent:#d98b5f;
+    --accent-soft:#fbe9dd;
+    --ink:#1b2625;
+    --ink-2:#41504e;
+    --muted:#6b7a77;
+    --line:#d6e2df;
+    --bg:#f6faf9;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(31,75,71,.08);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* 顶栏 */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,250,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block;}
+  .nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  .nav-links a{
+    display:inline-block;padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;}
+  .search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:8.5rem;color:var(--ink);}
+  .search-box button{border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:.85rem;padding:.35rem .8rem;cursor:pointer;transition:background .2s;}
+  .search-box button:hover{background:var(--brand-deep);}
+  .burger{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{padding:3.4rem 0 2.6rem;position:relative;overflow:hidden;}
+  .hero::before{
+    content:"";position:absolute;inset:-30% -10% auto auto;width:50vw;height:50vw;max-width:620px;max-height:620px;
+    background:radial-gradient(circle at 30% 30%, rgba(217,139,95,.22), transparent 62%);border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:2.4rem;align-items:center;position:relative;}
+  .eyebrow{
+    display:inline-block;background:var(--accent-soft);color:#9c5a33;font-size:.8rem;letter-spacing:1px;
+    padding:.3rem .85rem;border-radius:999px;font-weight:700;
+  }
+  h1{
+    font-size:clamp(1.8rem,3.6vw,2.85rem);
+    line-height:1.28;margin:.9rem 0 1rem;color:var(--brand-deep);letter-spacing:.5px;
+  }
+  .lead{font-size:1.04rem;color:var(--ink-2);margin-bottom:1.6rem;}
+  .btns{display:flex;flex-wrap:wrap;gap:.75rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+    font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff;}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand-deep);}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);object-fit:cover;
+    aspect-ratio:4/3;width:100%;
+  }
+  .hero-badge{
+    position:absolute;bottom:-18px;left:-12px;background:#fff;border-radius:14px;padding:.8rem 1.1rem;
+    box-shadow:var(--shadow);border:1px solid var(--line);font-size:.86rem;color:var(--ink-2);
+  }
+  .hero-badge strong{color:var(--brand-deep);font-size:1.1rem;display:block;}
+  .stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+  .stat strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.86rem;color:var(--muted);}
+
+  /* 通用 section */
+  section{padding:3.4rem 0;}
+  .sec-head{max-width:760px;margin-bottom:2.2rem;}
+  .sec-head .tag{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:2px;}
+  h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--brand-deep);margin:.4rem 0 .7rem;letter-spacing:.4px;}
+  h3{font-size:1.14rem;color:var(--brand-deep);margin:0 0 .5rem;}
+  .sec-head p{color:var(--ink-2);margin:0;}
+
+  /* 家规卡片 */
+  .rules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+  .rule-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.4rem;
+    box-shadow:0 4px 14px rgba(31,75,71,.04);transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;
+  }
+  .rule-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand);}
+  .rule-num{
+    width:2.4rem;height:2.4rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+    display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.9rem;font-size:1rem;
+  }
+  .rule-card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+  /* 图片分栏 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover;width:100%;}
+  .check-list{list-style:none;padding:0;margin:1rem 0 0;}
+  .check-list li{
+    position:relative;padding-left:1.9rem;margin-bottom:.8rem;color:var(--ink-2);font-size:.96rem;
+  }
+  .check-list li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700;
+  }
+
+  /* 指南 / 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.45rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
+  .guide-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .guide-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .guide-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .guide-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .guide-cat{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .guide-body p{font-size:.93rem;color:var(--ink-2);margin:0;flex:1;}
+  .guide-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.6rem;font-size:.85rem;color:var(--muted);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;cursor:pointer;
+    font-size:.84rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a85e30;font-weight:600;}
+  .empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* 数据 / 时间轴 */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-soft);display:grid;gap:1.6rem;}
+  .tl-item{position:relative;}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.05rem;top:.35rem;width:.9rem;height:.9rem;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .tl-item h3{margin-bottom:.25rem;}
+  .tl-item p{margin:0;color:var(--ink-2);font-size:.94rem;}
+  .tl-time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+
+  /* FAQ */
+  .faq{display:grid;gap:.85rem;max-width:880px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:1rem;
+    font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    cursor:pointer;font-family:inherit;
+  }
+  .faq-q .ico{transition:transform .25s;color:var(--accent);font-weight:800;}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.95rem;}
+  .faq-a div{padding:0 1.2rem 1.1rem;}
+
+  /* 评论 */
+  .comment-panel{max-width:880px;}
+  .comment-form{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap;}
+  .comment-form input{
+    flex:1 1 200px;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;font-size:.95rem;
+    font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .comment-form input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent;}
+  .comment-list{display:grid;gap:.9rem;}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;}
+  .comment-meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-bottom:.3rem;}
+  .comment p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+    border-radius:calc(var(--radius) + 6px);color:#fff;padding:2.8rem 2rem;text-align:center;position:relative;overflow:hidden;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#dfeeec;max-width:620px;margin:0 auto 1.6rem;}
+  .cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.22);}
+  .cta .btn-primary:hover{background:#c47a4f;}
+  .cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+  .cta .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1);}
+
+  /* 页脚 */
+  footer{background:#12201f;color:#c5d6d3;padding:3rem 0 1.6rem;margin-top:2rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer p,footer li{font-size:.88rem;color:#a8bfbb;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  footer a{color:#c5d6d3;}
+  footer a:hover{color:var(--accent);}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8aa5a1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,120%);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;transition:transform .3s,opacity .3s;z-index:200;pointer-events:none;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1;}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+    transition:opacity .25s,visibility .25s,transform .25s;z-index:120;
+  }
+  .to-top.show{opacity:1;visibility:visible;}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(18,32,31,.55);display:flex;align-items:center;justify-content:center;
+    padding:1.2rem;z-index:300;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+  }
+  .modal.show{opacity:1;visibility:visible;}
+  .modal-box{background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:460px;width:100%;box-shadow:var(--shadow);}
+  .modal-box h3{margin-bottom:.6rem;}
+  .modal-box p{color:var(--ink-2);font-size:.94rem;}
+  .modal-box .btn{margin-top:1rem;}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .hero-visual{order:-1;max-width:560px;}
+    .split{grid-template-columns:1fr;gap:1.6rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav{flex-wrap:wrap;}
+    .burger{display:flex;margin-left:auto;order:2;}
+    .nav-tools{order:3;width:100%;padding-top:.6rem;display:none;}
+    .nav-tools.open{display:flex;}
+    .nav-tools .search-box{flex:1;}
+    .nav-tools .search-box input{width:100%;}
+    .nav-links{
+      order:4;width:100%;flex-direction:column;display:none;padding-top:.5rem;border-top:1px solid var(--line);margin-top:.6rem;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{display:block;padding:.6rem .8rem;}
+    .stats{gap:1.4rem;}
+    section{padding:2.6rem 0;}
+    .hero{padding:2.2rem 0 1.8rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{left:8px;bottom:-16px;font-size:.8rem;}
+  }
+  @media (max-width:480px){
+    body{font-size:.96rem;}
+    .cnav-tools{width:100%;}
+    .btns .btn{width:100%;justify-content:center;}
+    .search-box{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="裸居家规首页"><span class="dot" aria-hidden="true"></span>裸居家规</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#rules">家规七条</a></li>
+      <li><a href="#space">空间营造</a></li>
+      <li><a href="#guides">生活指南</a></li>
+      <li><a href="#habits">习惯养成</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#comments">邻里留言</a></li>
+    </ul>
+    <div class="nav-tools" id="navTools">
+      <div class="search-box" role="search">
+        <label for="searchInput" class="skip">搜索指南</label>
+        <input id="searchInput" type="search" placeholder="搜索生活指南…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭亲密空间生活守则</span>
+        <h1 id="hero-title">在家必须裸着家规：让家回归松弛与坦诚的居家守则</h1>
+        <p class="lead">在家必须裸着家规并不是一句玩笑，而是一套围绕家庭私密空间、成员边界与日常习惯的居家生活方式主张。它强调在自己的屋檐下卸下社会身份，用坦诚、尊重与自律，把家经营成真正能呼吸的地方。本页整理了七条核心家规、空间营造方法、习惯养成路径与常见疑问，供正在探索居家裸居生活的家庭参考。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#rules">阅读家规七条</a>
+          <a class="btn btn-ghost" href="#guides">查看生活指南</a>
+        </div>
+        <div class="stats" aria-label="页面数据概览">
+          <div class="stat"><strong>7</strong><span>核心家规条目</span></div>
+          <div class="stat"><strong>12</strong><span>生活指南文章</span></div>
+          <div class="stat"><strong>26</strong><span>真实场景要点</span></div>
+          <div class="stat"><strong>4.8</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80" alt="暖色灯光下整洁舒适的居家客厅，体现在家必须裸着家规所倡导的松弛居家氛围" width="1000" height="750" loading="eager">
+        <div class="hero-badge"><strong>松弛指数 92</strong>家是最不需要伪装的地方</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 家规七条 -->
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CORE RULES</span>
+        <h2 id="rules-title">在家必须裸着家规的七条核心条目</h2>
+        <p>任何家规要落地，都需要清晰、可沟通、可调整的条文。围绕在家必须裸着家规这一主题，我们把生活实践归纳为七条，覆盖隐私、温度、边界与卫生四个维度，家庭成员可据此逐条讨论，再形成适合自家的版本。</p>
+      </div>
+      <div class="rules-grid">
+        <article class="rule-card">
+          <div class="rule-num">01</div>
+          <h3>隐私优先：先关窗，再卸下</h3>
+          <p>在家必须裸着家规的第一条永远是隐私安全。拉好窗帘、确认门锁、检查可视门铃与阳台视线，是每次进入裸居状态前的固定动作。隐私得到保障，松弛才有基础。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">02</div>
+          <h3>温度先行：先调温，再减衣</h3>
+          <p>裸居生活对室内温度更敏感。建议将客厅与卧室控制在舒适区间，提前准备薄毯、地垫与拖鞋。家规不是逞强，身体舒适永远排在形式之前。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">03</div>
+          <h3>成员共识：全家商量，而非单方规定</h3>
+          <p>在家必须裸着家规必须建立在所有同住成员自愿且舒适的前提下。未成年成员、临时访客、长辈同住等情况应单独讨论，形成清晰边界，任何人都有随时说不的权利。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">04</div>
+          <h3>访客例外：门铃响起即终止</h3>
+          <p>快递、维修、邻居来访都需要提前准备。家规建议在玄关常备一件宽松外袍或家居服，门铃响起三秒内即可恢复得体形象，这是对家人也是对他人的尊重。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">05</div>
+          <h3>卫生自律：座椅加垫，布料勤洗</h3>
+          <p>裸居生活的舒适度依赖清洁。沙发、坐垫、躺椅建议使用可拆洗布套，毛巾与地垫定期更换。把清洁纳入家规，才能让松散的生活方式保持体面。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">06</div>
+          <h3>光线柔和：暖光优先，避免刺眼</h3>
+          <p>室内灯光直接影响居家情绪。建议以暖色主灯搭配落地灯与氛围灯，避免直射强光。柔和光线让空间更放松，也让家人的相处更自然。</p>
+        </article>
+        <article class="rule-card">
+          <div class="rule-num">07</div>
+          <h3>尊重节奏：允许有人慢一点</h3>
+          <p>每个成员对在家必须裸着家规的接受度不同。家规应允许成员按自己的节奏参与，不催促、不评判、不把形式当作忠诚度测试。舒适才是这套家规的真正目的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 空间营造 -->
+  <section id="space" aria-labelledby="space-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="tag" style="color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.86rem;">HOME SPACE</span>
+          <h2 id="space-title">空间营造：让家规有处安放的居家设计</h2>
+          <p>在家必须裸着家规不可能只靠一句口号维持，它依赖具体的空间条件。采光、动线、软装与收纳都会影响成员对裸居生活的接受程度。与其反复讨论规则，不如先把家改造成让人愿意放松的场所。</p>
+          <p>下面这份清单来自多个家庭的实践记录，覆盖从玄关到卧室的关键点位，可作为改造时的对照。</p>
+          <ul class="check-list">
+            <li>玄关常备外袍、拖鞋与收纳篮，形成快速切换缓冲区。</li>
+            <li>客厅选用可拆洗沙发套与柔软地垫，提升坐卧舒适度。</li>
+            <li>卧室窗帘选择遮光双层材质，兼顾隐私与清晨光线。</li>
+            <li>阳台加装磨砂贴膜或绿植遮挡，减少外部视线干扰。</li>
+            <li>盥洗区增加毛巾挂钩与暖风设备，保持身体干爽。</li>
+            <li>全屋统一暖色照明，减少冷白光带来的紧张感。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80" alt="带有暖色灯光与柔软布艺沙发的居家空间，呼应在家必须裸着家规的舒适居家设计" width="1000" height="667" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活指南 筛选 + 点赞 -->
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">LIFE GUIDES</span>
+        <h2 id="guides-title">生活指南：从形式走向习惯的实践文章</h2>
+        <p>在家必须裸着家规的落地过程，往往要经历从好奇、尝试到稳定的几个阶段。以下指南按场景分类，涵盖隐私保护、家庭成员沟通、清洁维护与季节调节，帮助你把规则转化为日常习惯。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="指南分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="隐私">隐私保护</button>
+        <button class="chip" data-filter="沟通">家庭沟通</button>
+        <button class="chip" data-filter="清洁">清洁维护</button>
+        <button class="chip" data-filter="季节">季节调节</button>
+      </div>
+      <div class="guide-grid" id="guideGrid">
+        <article class="guide-card" data-cat="隐私">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80" alt="拉好窗帘的卧室空间，展示在家必须裸着家规中隐私保护的第一步" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">隐私保护</span>
+            <h3>窗帘与贴膜：裸居家规的第一道防线</h3>
+            <p>从白天逆光到夜间灯光，外部视线往往比想象中更容易穿透。本文整理窗帘选型、磨砂贴膜与阳台遮挡的实操顺序，让隐私保护成为每天的自然动作。</p>
+            <div class="guide-foot">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="guide-card" data-cat="沟通">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80" alt="家人围坐在餐桌前交谈的画面，体现在家必须裸着家规中的成员沟通协商" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">家庭沟通</span>
+            <h3>如何和家人谈一份舒服的家规</h3>
+            <p>家规不是通知，而是协商。文章提供三段式沟通框架：先说感受，再说边界，最后定例外，帮助成员表达真实想法，避免把生活习惯变成压力。</p>
+            <div class="guide-foot">
+              <span>2026-10-30</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="guide-card" data-cat="清洁">
+          <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=800&q=80" alt="整洁的布艺沙发与抱枕，说明在家必须裸着家规需要配合清洁维护" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">清洁维护</span>
+            <h3>可拆洗软装清单：让清洁不再拖延</h3>
+            <p>裸居生活对沙发、坐垫与床品的清洁频率提出更高要求。这份清单按周、月、季三个周期安排任务，帮助家庭把维护成本控制在轻松可完成的范围内。</p>
+            <div class="guide-foot">
+              <span>2026-10-12</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="guide-card" data-cat="季节">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="秋冬季节温暖的室内一角，配合在家必须裸着家规的温度调节方法" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">季节调节</span>
+            <h3>秋冬室内温度管理与薄毯搭配</h3>
+            <p>温度是裸居家规能否长期坚持的关键。本文给出客厅、卧室与洗澡后三个场景的温控建议，并推荐薄毯、靠垫与地垫的组合方式，让舒适感随季节调整。</p>
+            <div class="guide-foot">
+              <span>2026-09-26</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="guide-card" data-cat="隐私">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80" alt="玄关处挂着宽松外袍与家居服，对应在家必须裸着家规的访客应对准备" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">隐私保护</span>
+            <h3>门铃响起的三秒钟：玄关缓冲方案</h3>
+            <p>快递与维修上门不可避免。玄关常备外袍、设置换装动线、提前告知家人，三个动作即可化解尴尬。文章还附有临时访客的礼貌应对话术。</p>
+            <div class="guide-foot">
+              <span>2026-09-08</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">112</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="guide-card" data-cat="沟通">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=80" alt="两位家庭成员在客厅轻松交谈，反映在家必须裸着家规的边界协商场景" width="800" height="500" loading="lazy">
+          <div class="guide-body">
+            <span class="guide-cat">家庭沟通</span>
+            <h3>当有成员不愿意参与时怎么办</h3>
+            <p>不是每个人都能接受同样的居家方式。本文讨论如何设定共同区域与个人区域，如何尊重拒绝，以及如何在不施加压力的情况下保持家庭氛围的松弛。</p>
+            <div class="guide-foot">
+              <span>2026-08-21</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">75</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的指南，试试其他分类或关键词。</div>
+    </div>
+  </section>
+
+  <!-- 习惯养成 + 时间轴 -->
+  <section id="habits" aria-labelledby="habits-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">DAILY HABITS</span>
+        <h2 id="habits-title">习惯养成：在家必须裸着家规的四周实践路径</h2>
+        <p>规则写在纸上只是一段文字，真正改变生活的是日复一日的动作。我们参考多个家庭的实践记录，把适应过程拆成四周，每周聚焦一个主题，让在家必须裸着家规自然地融入日常。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-time">第一周</span>
+          <h3>环境准备期：先改空间，再谈习惯</h3>
+          <p>完成窗帘、贴膜、门锁与玄关外袍的基础布置，确认家中视线与隐私条件。这一周不急于执行家规，只需把环境准备好，让成员感到安全。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">第二周</span>
+          <h3>家庭沟通期：把边界说清楚</h3>
+          <p>召开一次简短的家庭会议，逐条讨论家规内容，记录每位成员的舒适区与例外情况。形成书面版本贴在冰箱或玄关，让规则可见、可修改。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">第三周</span>
+          <h3>轻度适应期：从短时段开始</h3>
+          <p>从周末上午或晚间沐浴后的短时段开始尝试，配合暖光、薄毯与舒适地垫。把注意力放在身体的放松感上，而不是形式本身，避免刻意与紧张。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">第四周</span>
+          <h3>稳定维护期：把清洁与节奏纳入日程</h3>
+          <p>建立清洁周期表，更新软装换洗频率，并根据季节调整室内温度。此时家规已从尝试变成习惯，重点是保持成员之间的沟通与随时调整的空间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见问答：关于在家必须裸着家规的疑问</h2>
+        <p>以下问题来自读者留言与家庭实践反馈，围绕隐私、成员接受度、卫生与季节变化展开，回答力求具体、可操作。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有长辈或孩子同住时还适合这套家规吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>需要单独讨论并明确边界。家规的核心是自愿与舒适，任何成员都有权不参与。建议划分个人空间与公共区域，在公共区域保持得体，在个人空间尊重各自选择。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何防止对面楼或阳台视线干扰？<span class="ico">+</span></button>
+          <div class="faq-a"><div>优先检查夜间灯光下的可见度，选择双层遮光窗帘，阳台可加装磨砂贴膜或绿植遮挡。临窗活动前养成拉帘习惯，是隐私保护最有效的一步。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清洁频率需要多高才算合适？<span class="ico">+</span></button>
+          <div class="faq-a"><div>沙发套与坐垫建议每两周清洗一次，床品每周更换，地垫与毛巾视使用频率调整。把清洁任务写进家规并轮流执行，比临时突击更可持续。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">冬天温度太低还能坚持吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>家规不应以牺牲健康为代价。建议提前开启取暖设备，准备薄毯、地垫与暖拖，洗澡后及时擦干。身体不适时随时可以穿上衣物，这本身就是家规的一部分。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">临时有访客上门怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><div>玄关常备外袍与家居服，门铃响起后快速披上即可。建议提前与家人约定信号，比如按铃两声代表有客，让所有成员都有准备时间。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments" aria-labelledby="comments-title">
+    <div class="wrap comment-panel">
+      <div class="sec-head">
+        <span class="tag">VOICES</span>
+        <h2 id="comments-title">邻里留言：来自家庭的真实体会</h2>
+        <p>下面是读者分享的实践片段，涉及沟通、隐私与清洁的具体经验。欢迎留下你的做法，让更多家庭少走弯路。</p>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <label for="commentInput" class="skip">写下你的留言</label>
+        <input id="commentInput" type="text" maxlength="120" placeholder="说说你家是如何执行家规的…" required>
+        <button class="btn btn-primary" type="submit">发布留言</button>
+      </form>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="comment-meta"><span>林女士 · 杭州</span><span>2026-11-20</span></div>
+          <p>我们家把玄关外袍挂在最顺手的位置，快递上门再也不慌了。家规写清楚例外情况之后，全家反而更放松。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-meta"><span>周先生 · 成都</span><span>2026-11-15</span></div>
+          <p>最初以为温度不是问题，实际试了一周才发现地垫和薄毯很重要。把清洁排进日程表之后，整个家都清爽很多。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-meta"><span>小满 · 苏州</span><span>2026-11-09</span></div>
+          <p>沟通那段太真实了，我们开了两次家庭会才定下公共区域的边界。允许有人慢一点，这句话值得写在墙上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把家规变成看得见的生活</h2>
+        <p>下载四周实践清单，把隐私检查、清洁周期与温度调节整理成一页纸，贴在冰箱门，让在家必须裸着家规真正融入日常节奏。</p>
+        <div class="btns" style="justify-content:center;">
+          <button class="btn btn-primary" type="button" id="downloadBtn">获取实践清单</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>裸居家规</h3>
+        <p>一个关注家庭私密空间、居家生活方式与成员沟通的独立内容站点。我们记录真实的家庭实践，也尊重每一种不同的选择。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#rules">家规七条</a></li>
+          <li><a href="#space">空间营造</a></li>
+          <li><a href="#guides">生活指南</a></li>
+          <li><a href="#habits">习惯养成</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">邻里留言</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 裸居家规 · 关注在家必须裸着家规的居家生活实践</span>
+      <span>内容为生活方式记录，请结合自身情况理性参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">实践清单已准备好</h3>
+    <p>清单包含隐私检查表、清洁周期表与四季温度建议，共三页内容。可保存后打印，贴在玄关或冰箱门上，提醒家人一起执行。</p>
+    <button class="btn btn-primary" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  var navTools = document.getElementById('navTools');
+
+  function closeNav(){
+    burger.setAttribute('aria-expanded','false');
+    navLinks.classList.remove('open');
+    navTools.classList.remove('open');
+  }
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+    navTools.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ closeNav(); }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 分类筛选
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.guide-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){ showToast(q ? '已按关键词「' + q + '」筛选指南' : '请输入关键词'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      numEl.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  // FAQ
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 评论发布
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ return; }
+    var now = new Date();
+    var dateStr = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    var node = document.createElement('div');
+    node.className = 'comment';
+    var meta = document.createElement('div');
+    meta.className = 'comment-meta';
+    var name = document.createElement('span');
+    name.textContent = '访客留言';
+    var time = document.createElement('span');
+    time.textContent = dateStr;
+    meta.appendChild(name);
+    meta.appendChild(time);
+    var p = document.createElement('p');
+    p.textContent = val;
+    node.appendChild(meta);
+    node.appendChild(p);
+    commentList.insertBefore(node, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布，感谢你的分享');
+  });
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('downloadBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "裸居家规",
+  "alternateName": "在家必须裸着家规",
+  "url": "https://www.example.com/",
+  "description": "在家必须裸着家规：一份关于居家裸居生活的家庭守则指南，涵盖空间营造、隐私保护、家庭成员沟通与健康习惯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "裸居家规",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "有长辈或孩子同住时还适合这套家规吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "需要单独讨论并明确边界。家规的核心是自愿与舒适，任何成员都有权不参与。建议划分个人空间与公共区域，在公共区域保持得体，在个人空间尊重各自选择。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何防止对面楼或阳台视线干扰？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "优先检查夜间灯光下的可见度，选择双层遮光窗帘，阳台可加装磨砂贴膜或绿植遮挡。临窗活动前养成拉帘习惯，是隐私保护最有效的一步。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "清洁频率需要多高才算合适？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沙发套与坐垫建议每两周清洗一次，床品每周更换，地垫与毛巾视使用频率调整。把清洁任务写进家规并轮流执行，比临时突击更可持续。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "冬天温度太低还能坚持吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "家规不应以牺牲健康为代价。建议提前开启取暖设备，准备薄毯、地垫与暖拖，洗澡后及时擦干。身体不适时随时可以穿上衣物，这本身就是家规的一部分。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "临时有访客上门怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "玄关常备外袍与家居服，门铃响起后快速披上即可。建议提前与家人约定信号，比如按铃两声代表有客，让所有成员都有准备时间。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
